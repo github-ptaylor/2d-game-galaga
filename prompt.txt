@@ -1,0 +1,18 @@
+prompt:
+    Make a 2d space game, in which I can fly a ship, avoid and blow up asteroids, and dogfight with other computer-controlled AI.
+    Be creative with the design of the ships. Ensure the gameplay works and is fun.
+
+    Name: Asteroid Game
+    Tools; HTML, TailWind CSS (CDN), Javascript 
+   
+
+prompt;
+    Make a 2d arcade game based-off off the arcade hit "Galaga".
+    Be creative with the design of the ships. Ensure the gameplay works and is fun.
+
+    Criteria;
+
+    1. HTML in separate file
+    2. Javacript in separeate file
+    3. The UI should be vibrant and dynamic.
+

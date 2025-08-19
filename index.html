@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Galax | A Galaga‑like</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div class="hud">
+        <div class="hud-left">
+          <span class="label">Score</span>
+          <span id="score" class="value">000000</span>
+        </div>
+        <div class="hud-center">
+          <span id="message"></span>
+        </div>
+        <div class="hud-right">
+          <span class="label">Level</span>
+          <span id="level" class="value">1</span>
+          <span class="label lives-label">Lives</span>
+          <span id="lives" class="value lives"></span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="pauseBtn" class="btn btn-mini" aria-label="Pause">Pause</button>
+      </div>
+
+      <div id="overlay" class="overlay visible">
+        <div class="panel">
+          <h1>NEON GALAX</h1>
+          <p>Fast, vibrant, Galaga‑inspired 2D arcade.</p>
+          <ul class="help">
+            <li>Move: ← → or A D</li>
+            <li>Shoot: Space</li>
+            <li>Start/Pause: Enter</li>
+          </ul>
+          <button id="startBtn" class="btn">Press Enter or Click to Start</button>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <script src="game.js"></script>
+  </body>
+  </html>
